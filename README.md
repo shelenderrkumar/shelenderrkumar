@@ -90,7 +90,7 @@ cut the median time to block from **5,940 ms to 0.44 ms** and stopped 100 of 100
 ([data](https://github.com/shelenderrkumar/Network-Monitoring-App/blob/main/bench/results/time_to_block.csv)).
 
 `eBPF/XDP` · `nDPI` · `Linux networking` · `Python`<br>
-📄 [Preprint](https://github.com/shelenderrkumar/Network-Monitoring-App/blob/main/paper/main.pdf) · measured on a real kernel testbed
+📄 [Paper (internal draft)](https://github.com/shelenderrkumar/Network-Monitoring-App/blob/main/paper/main.pdf) · measured on a real kernel testbed
 
 </td>
 <td width="50%" valign="top">
